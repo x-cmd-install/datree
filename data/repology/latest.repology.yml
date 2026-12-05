@@ -1,3 +1,84 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.21
+  origversion: 1.8.21-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.20
+  origversion: 1.8.20-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.14
+  origversion: 1.8.14-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.12
+  origversion: 1.8.12-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.8
+  origversion: 1.8.8-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.32
+  origversion: 1.8.32-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.27
+  origversion: 1.8.27-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.26
+  origversion: 1.8.26-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: datree
+  visiblename: datree
+  version: 1.8.24
+  origversion: 1.8.24-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: arch
   subrepo: extra
   srcname: datree
@@ -155,6 +236,18 @@
     - jceb@e-jc.de
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: datree
+  visiblename: datree
+  version: 1.9.19
+  origversion: null
+  status: newest
+  summary: CLI tool to ensure K8s manifests and Helm charts follow best practices
+  maintainers:
+    - azat@bahawi.net
+    - jceb@e-jc.de
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: datree
   visiblename: datree
@@ -167,17 +260,6 @@
     - jceb@e-jc.de
   licenses:
     - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: datree
-  binname: datree
-  visiblename: datree
-  version: 1.9.19
-  origversion: 1.9.19-2
-  status: newest
-  summary: CLI tool to ensure K8s manifests and Helm charts follow best practices as well as your organization’s policies
-  licenses:
-    - Apache
 - repo: scoop
   subrepo: main
   binname: datree
@@ -427,87 +509,6 @@
   visiblename: datree
   version: 1.8.33
   origversion: 1.8.33-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.32
-  origversion: 1.8.32-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.27
-  origversion: 1.8.27-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.26
-  origversion: 1.8.26-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.24
-  origversion: 1.8.24-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.21
-  origversion: 1.8.21-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.20
-  origversion: 1.8.20-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.14
-  origversion: 1.8.14-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.12
-  origversion: 1.8.12-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: datree
-  visiblename: datree
-  version: 1.8.8
-  origversion: 1.8.8-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
